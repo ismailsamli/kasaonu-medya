@@ -25,6 +25,11 @@ Her çalışmaya başlamadan önce bu dosyayı, FORMAT.md'yi ve KONULAR.md'yi ok
 - Ses: ElevenLabs klonu "İsmail - Kasa Önü" (Inspector'da ses kontrol edilir; başka sese kaymasın).
 - Kısaltmalar Türkçe okunur: seslendirme metninde AVM → "A-Ve-Me" (ya da "alışveriş merkezi"), İngilizce okunuş ("eyviem") yasak. Yapay zekâ gibi duran her şey düzeltilir.
 
+## Kitle (28 Kas kararı)
+- Her video TEK kitleye seslenir: satıcı videosunda satıcıya ("Satıcıysan…"), alıcı videosunda alıcıya ("Alıcıysan…"). Aynı videoda iki tarafa birden konuşulmaz (en fazla bir cümlelik not).
+- Hangi taraf daha çok izlenir ve takip getirirse oraya ağırlık verilir. Her videoda ölçülen: izlenme, atlama oranı, izlenen saniye, 1.000 izlenmede takip sayısı.
+- Arkadaş/tanıdıktan toplu takip istenmez (izlemeyen takipçi dağıtımı bozar); paylaşım hedef kitleye (esnaf grupları, satıcılar) yapılır.
+
 ## İş birlikleri
 - İş birliği videosu gerçek tanıtım olmalı: firmanın kendi logosu ve ekran görüntüleri, net yönlendirme (site, hesap, teklif). Firmanın cümleleri birebir kopyalanmaz; bizim hikâye tarzımızla anlatılır.
 - Otoİşlerim: 15 gün ücretsiz, kredi kartı yok (20 dakikalık demo değil). Collab: @otoislerim.
