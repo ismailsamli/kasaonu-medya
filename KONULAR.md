@@ -34,6 +34,7 @@ Kaynak: instagram.com/kasaonu.tr, 23 Kasım 2026 taraması.
 | 25 Kas | DgLJDLQu8Tp | AVM'de saat/pencere yok (Gruen etkisi) | v3 format |
 | 26 Kas | DgNgQTSuzXT | Sadakat kartında hazır 2 damga (hazır ilerleme etkisi) | v3 format |
 | 27 Kas | DgQF5pVOeH- | Stokta son 2 ürün: sahte azlık (kurabiye kavanozu, Efsane Cuma) | v3 format |
+| 28 Kas | DgSp9lIOjV- | Kartla ödeyince 2 kattan fazla teklif (ödeme acısı) | v3 format |
 
 ## Hazır ama yayınlanmamış
 - uniforma01: self-checkout kasada müşteri kasiyerin işini yapıyor
