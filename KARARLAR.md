@@ -42,3 +42,7 @@ Her çalışmaya başlamadan önce bu dosyayı, FORMAT.md'yi ve KONULAR.md'yi ok
   - Gönderme (paylaşım) / erişim ≥ %1,
   - Profil ziyaretinden takibe dönüş ölçülüyor ve biyografi + sabitlenenler hazır.
 - Eşik geçilince: en iyi organik video ile küçük bütçeli test (takipçi değil, video izlenmesi/profil ziyareti hedefi), başarı ölçüsü "takipçi başı maliyet" ve 7 gün sonra takipte kalan oranı. Sahte takipçi / takipçi satın alma asla.
+
+## Ses (2 Ara kararı)
+- ElevenLabs üyeliği bitti. VoiceStudio (OmniVoice) denendi, Türkçe kalitesi çok kötü çıktı, İsmail programı kaldırdı.
+- ElevenLabs yeniden açılana kadar: metni Claude yazar, İsmail telefonla kendi sesiyle okur, Claude keser/temizler/zamanlar.
