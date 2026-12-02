@@ -37,6 +37,7 @@ Kaynak: instagram.com/kasaonu.tr, 23 Kasım 2026 taraması.
 | 28 Kas | DgSp9lIOjV- | Kartla ödeyince 2 kattan fazla teklif (ödeme acısı) | v3 format |
 | 29 Kas | DgVOf8Gu4Et | Market müziği yavaş, satış %38 fazla (Milliman 1982) | v3 format |
 | 30 Kas | DgX8f6tgaZ1 | Mağaza kokusu (lavanta) sakinleştirir, daha çok aldırır | v3 format, 380 izlenme |
+| 2 Ara | Dgcl0FPO8Sc | Aynı şarap $10/$90 etiketle: fiyat tadı değiştirir (Plassmann 2008) | ELEMAN döndü, İsmail kendi sesi |
 
 ## Hazır ama yayınlanmamış
 - uniforma01: self-checkout kasada müşteri kasiyerin işini yapıyor
