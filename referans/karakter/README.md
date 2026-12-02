@@ -14,3 +14,8 @@
 - Yapabildikleri: sese göre ağız, göz kırpma, konuşurken hafif baş sallama, yürüme (bacak/kol salınımı, yön çevirme), jestler: rest, anlat, acik, goster, bas (başparmak), yukari, dusun.
 - Kural: jest anlamlı yerde değişir (bir şeyi gösterirken goster, soru sorarken acik). Bilim adamı sadece deney/araştırma cümlelerinde, ilgili bir kartla çıkar.
 - Kod: uret/rig.py (RIG fonksiyonu), kesme: karakter/rig_kes.py
+
+## 2 Ara akşam KARAR: Ana karakter = bilim adamı (kırmızı gözlüklü, beyaz önlüklü). Siyah kazaklı iptal.
+- Parça kesme yok: tek parça çizim, iskelet ağırlıklı örgüyle (WebGL) bükülüyor. Kod: uret/skin.py (SKIN fonksiyonu), örgü: karakter/bil/yap.py
+- Eller el sayfasından (6 el), ağız sese göre, göz kırpma, bakış yönü, jestler: rest, anlat, acik, goster, gosterL, bas, salla, yumruk, dusun
+- Yürüme henüz yok (yan poz çizimi gerekirse istenecek).
