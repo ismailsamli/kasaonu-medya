@@ -48,4 +48,4 @@ Her çalışmaya başlamadan önce bu dosyayı, FORMAT.md'yi ve KONULAR.md'yi ok
 - ElevenLabs yeniden açılana kadar: metni Claude yazar, İsmail telefonla kendi sesiyle okur, Claude keser/temizler/zamanlar.
 
 ## Paylaşım saati (2 Ara kararı)
-- Video hazır olsa bile Instagram'a 19:00–20:00 arasında atılır. Öğleden sonra "hazır oldu, atayım" yok.
+- Video her gün 19:07 için planlanır (Meta Business Suite). Hazır olsa bile erken atılmaz.
