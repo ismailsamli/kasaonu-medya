@@ -46,3 +46,6 @@ Her çalışmaya başlamadan önce bu dosyayı, FORMAT.md'yi ve KONULAR.md'yi ok
 ## Ses (2 Ara kararı)
 - ElevenLabs üyeliği bitti. VoiceStudio (OmniVoice) denendi, Türkçe kalitesi çok kötü çıktı, İsmail programı kaldırdı.
 - ElevenLabs yeniden açılana kadar: metni Claude yazar, İsmail telefonla kendi sesiyle okur, Claude keser/temizler/zamanlar.
+
+## Paylaşım saati (2 Ara kararı)
+- Video hazır olsa bile Instagram'a 19:00–20:00 arasında atılır. Öğleden sonra "hazır oldu, atayım" yok.
