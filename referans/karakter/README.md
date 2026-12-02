@@ -8,3 +8,9 @@
 - Sürekli poz değiştirme ve zıplatma YOK. Ana karakter tek pozda (sayfadaki önden duran hal, host_ana.png) sabit durur.
 - Ağzı sese göre açılıp kapanır (4 ağız şekli), arada göz kırpar, çok hafif nefes alır. Kod: spr.py host()/HOST().
 - Bilim adamı sadece araştırma kısmında bir kez girer ve sabit durur.
+
+## İskelet (rig) — 2 Ara akşam
+- Ana karakter parçalara ayrıldı: kafa, gövde, iki bacak (çizimden kesildi, rig_*.png), kollar kodla çizildi (dirsekli, 5 el şekli).
+- Yapabildikleri: sese göre ağız, göz kırpma, konuşurken hafif baş sallama, yürüme (bacak/kol salınımı, yön çevirme), jestler: rest, anlat, acik, goster, bas (başparmak), yukari, dusun.
+- Kural: jest anlamlı yerde değişir (bir şeyi gösterirken goster, soru sorarken acik). Bilim adamı sadece deney/araştırma cümlelerinde, ilgili bir kartla çıkar.
+- Kod: uret/rig.py (RIG fonksiyonu), kesme: karakter/rig_kes.py
