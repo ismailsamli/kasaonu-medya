@@ -41,6 +41,9 @@ Kaynak: instagram.com/kasaonu.tr, 23 Kasım 2026 taraması.
 
 ## Hazır ama yayınlanmamış
 - uniforma01: self-checkout kasada müşteri kasiyerin işini yapıyor
+- bagis01: kasada "üstünü bağışlar mısınız" (herkesin önünde hayır diyememe) — metin hazır, referans/metin/siradaki_3.md (2 Ara videosu bunu "yarın" diye vaat etti)
+- cay01: "günde bir çay parası" (fiyatı küçük parçalara bölme, abonelik) — metin hazır
+- cek01: 500 TL hediye çeki, kasada fazlası ödeniyor / kullanılmadan kalıyor — metin hazır
 
 ## Bitmiş konu aileleri (yakını da yapılmaz)
 kahve/boy seçimi · indirim şişirme · gizli küçülme (gramaj, yaprak) · market yerleşimi (arka, alt raf, araba, kasa önü) · menü fiyatı · dokunma/sahiplik · karşılıklılık · sol hane · bedava · tuzak seçenek

@@ -17,3 +17,14 @@ Her madde geçmeli; biri bile kalırsa kanca yeniden yazılır.
 
 Hedef: 3 sn geçme ≥ %65, ortalama izleme ≥ 15 sn.
 Hangi kalıp (yakalama / rakam şoku / ters köşe / sır / 3 sn testi) daha iyi tutuyorsa sonraki videolarda ağırlık ona verilir.
+
+## 3 Aralık ölçümü (Metricool)
+| Video | Kanca kalıbı | 3 sn'de giden | Ort. izleme | İzlenme | Gönderme |
+|---|---|---|---|---|---|
+| 25 Kas AVM saat | soru ("en son ne zaman saat gördün?") | %42 | 15,7 sn | 171 | 2 |
+| 26 Kas hazır 2 damga | TEZAT (hediye → hediye değil) | %43 | 17,9 sn | 1.431 | 3 |
+| 27 Kas son 2 ürün | soru + "deney" | %58 | 12,1 sn | 139 | 0 |
+| 28 Kas kartla ödeme | soru + "bir deney söylüyor / üniversite" | %45 | 13,2 sn | 148 | 0 |
+| 29 Kas market müziği | soru + "1982'de deney" | %57 | 10,6 sn | 152 | 1 |
+| 30 Kas lavanta kokusu | iddia + "Fransa'da deney" | %47 | 13,0 sn | 152 | 1 |
+Sonuç: tezat kanca tuttu; soru + deney/yıl/üniversite girişi ilk 3 sn'de kaçırdı. Sıradaki metinlerde deney, yıl, yüzde yok (İsmail'in Kasım kuralı).
