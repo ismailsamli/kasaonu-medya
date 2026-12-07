@@ -49,3 +49,12 @@ Her çalışmaya başlamadan önce bu dosyayı, FORMAT.md'yi ve KONULAR.md'yi ok
 
 ## Paylaşım saati (2 Ara kararı)
 - Video her gün 19:07 için planlanır (Meta Business Suite). Hazır olsa bile erken atılmaz.
+
+## Kanca (7 Aralık ölçümüyle bağlayıcı oldu)
+- Kanca TEZAT olmak zorunda: 1. cümle beklenti kurar, 2. cümle kırar. Ölçüm: tezat kancalı 26 Kas videosu 1.431 izlenme / 17,9 sn; soru + "deney / yıl / üniversite" girişli 5 video 139-153 izlenme / 10,6-13,2 sn.
+- Seslendirmenin ilk cümlesinde "bir deney", "bir araştırma", "üniversite", yıl (1982 gibi) ve yüzde YASAK. Rakam sadece günlük hesap olabilir (15 × 365 gibi).
+- Metin yazıldıktan sonra referans/kanca-testi.md'deki A listesi tek tek işaretlenir; bir madde kalırsa kanca yeniden yazılır.
+
+## Yayın durursa (7 Aralık kuralı)
+- Günlük hesapta iki gün üst üste video yoksa bu bir arıza sayılır: Claude sebebi tespit eder, İsmail'e tek maddelik "şu lazım" mesajı atar ve beklemez.
+- 3-7 Aralık'ta beş gün video çıkmadı. Sebep: seslendirme. ElevenLabs kapalı, metinler hazır ama ses yok. Metin hazırlamak tek başına iş bitmiş sayılmaz.

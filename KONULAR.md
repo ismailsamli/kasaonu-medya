@@ -39,6 +39,9 @@ Kaynak: instagram.com/kasaonu.tr, 23 Kasım 2026 taraması.
 | 30 Kas | DgX8f6tgaZ1 | Mağaza kokusu (lavanta) sakinleştirir, daha çok aldırır | v3 format, 380 izlenme |
 | 2 Ara | Dgcl0FPO8Sc | Aynı şarap $10/$90 etiketle: fiyat tadı değiştirir (Plassmann 2008) | ELEMAN döndü, İsmail kendi sesi |
 
+## Yayın boşluğu
+- 3-7 Aralık: video yayınlanmadı (5 gün). Sebep: seslendirme yok. 2 Aralık videosunun verdiği "yarın: üstünü bağışlar mısınız" sözü hâlâ tutulmadı → sıradaki video bagis01 olmalı.
+
 ## Hazır ama yayınlanmamış
 - uniforma01: self-checkout kasada müşteri kasiyerin işini yapıyor
 - bagis01: kasada "üstünü bağışlar mısınız" (herkesin önünde hayır diyememe) — metin hazır, referans/metin/siradaki_3.md (2 Ara videosu bunu "yarın" diye vaat etti)

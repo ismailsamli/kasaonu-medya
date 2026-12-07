@@ -28,3 +28,11 @@ Hangi kalıp (yakalama / rakam şoku / ters köşe / sır / 3 sn testi) daha iyi
 | 29 Kas market müziği | soru + "1982'de deney" | %57 | 10,6 sn | 152 | 1 |
 | 30 Kas lavanta kokusu | iddia + "Fransa'da deney" | %47 | 13,0 sn | 152 | 1 |
 Sonuç: tezat kanca tuttu; soru + deney/yıl/üniversite girişi ilk 3 sn'de kaçırdı. Sıradaki metinlerde deney, yıl, yüzde yok (İsmail'in Kasım kuralı).
+
+## 7 Aralık ölçümü (Metricool)
+- 1-7 Aralık arası Metricool'da hiç Reels verisi yok: 30 Kasım'dan sonra yeni video yayınlanmadı (2 Aralık videosu hariç, o da Metricool'a düşmemiş).
+- Takipçi 1 Aralık'tan beri 28. 23 Kasım'dan bu yana net +2.
+- Son 5 yayınlanmış video (26-30 Kas) ortalaması: 405 izlenme, 13,4 sn izleme, gönderme/erişim %0,29, yorum 2 (hepsi tek videodan).
+- Reklam eşiğinin üç şartı da geçilmedi (18 sn, %1, profil->takip ölçümü).
+- Not: Metricool izlenmeleri Instagram'ın gösterdiğinden düşük geliyor (30 Kas videosu: Metricool 153, profilde 380). Karşılaştırmalar tek kaynaktan (Metricool) yapılmalı.
+
