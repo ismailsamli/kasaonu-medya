@@ -36,3 +36,7 @@ Sonuç: tezat kanca tuttu; soru + deney/yıl/üniversite girişi ilk 3 sn'de ka�
 - Reklam eşiğinin üç şartı da geçilmedi (18 sn, %1, profil->takip ölçümü).
 - Not: Metricool izlenmeleri Instagram'ın gösterdiğinden düşük geliyor (30 Kas videosu: Metricool 153, profilde 380). Karşılaştırmalar tek kaynaktan (Metricool) yapılmalı.
 
+
+## 10 Aralık ölçümü
+- Metricool'da son 5 Reels yine 26-30 Kas (2 Ara videosu Metricool'da görünmüyor). Ort. 407 izlenme, 13,3 sn izlenen, gönderme/erişim %0,28, yorum 2. Takipçi 28 (1 Ara'dan beri sabit).
+- 2 Ara'dan beri yeni video yok (8 gün). Kanca kuralı yeni videoyla ölçülemedi. Sıradaki: bagis01 (tezat kanca, metin hazır), ses bekleniyor.

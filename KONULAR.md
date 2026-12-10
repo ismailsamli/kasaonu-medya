@@ -40,7 +40,7 @@ Kaynak: instagram.com/kasaonu.tr, 23 Kasım 2026 taraması.
 | 2 Ara | Dgcl0FPO8Sc | Aynı şarap $10/$90 etiketle: fiyat tadı değiştirir (Plassmann 2008) | ELEMAN döndü, İsmail kendi sesi |
 
 ## Yayın boşluğu
-- 3-7 Aralık: video yayınlanmadı (5 gün). Sebep: seslendirme yok. 2 Aralık videosunun verdiği "yarın: üstünü bağışlar mısınız" sözü hâlâ tutulmadı → sıradaki video bagis01 olmalı.
+- 3-10 Aralık: video yayınlanmadı (8 gün; 10 Ara kontrolünde hâlâ ses yok, planlı yayın görevi yok). Sebep: seslendirme yok. 2 Aralık videosunun verdiği "yarın: üstünü bağışlar mısınız" sözü hâlâ tutulmadı → sıradaki video bagis01 olmalı.
 
 ## Hazır ama yayınlanmamış
 - uniforma01: self-checkout kasada müşteri kasiyerin işini yapıyor
